@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUNI - 당신의 일상이 작품이 되는 공간</title>
+    
+    <!-- 성능 최적화 -->
+    <meta name="description" content="30-40대를 위한 모던 미니멀 가구 브랜드. 당신의 일상이 작품이 되는 공간을 만들어보세요.">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- 중요 이미지 프리로드 -->
+    <link rel="preload" as="image" href="assets/images/optimized/mainhero-web.jpg">
+    <link rel="preload" as="image" href="assets/images/optimized/mainhero-mobile.jpg" media="(max-width: 768px)">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500;600&display=swap">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/main.css">
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <a href="/" class="logo">FUNI</a>
+            <ul class="nav-menu">
+                <li><a href="#spaces">공간</a></li>
+                <li><a href="#collections">컬렉션</a></li>
+                <li><a href="/about">브랜드</a></li>
+                <li><a href="/showroom">쇼룸</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="메뉴">
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-media">
+            <img src="assets/images/optimized/mainhero-web.jpg" 
+                 srcset="assets/images/optimized/mainhero-mobile.jpg 768w, 
+                         assets/images/optimized/mainhero-web.jpg 1920w"
+                 sizes="100vw"
+                 alt="모던 거실 공간" 
+                 class="hero-image"
+                 loading="eager">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="line line-1">당신의 일상이</span>
+                <span class="line line-2">작품이 되는 공간</span>
+            </h1>
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Space Selection -->
+    <section id="spaces" class="space-selection">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">공간을 선택하세요</h2>
+                <p class="section-subtitle">당신의 라이프스타일에 맞는 공간을 둘러보세요</p>
+            </div>
+            
+            <div class="space-grid">
+                <a href="/spaces/living-room.html" class="space-card" data-space="living">
+                    <div class="space-image">
+                        <img src="assets/images/optimized/living2-web.jpg" 
+                             srcset="assets/images/optimized/living2-mobile.jpg 768w, 
+                                     assets/images/optimized/living2-web.jpg 1920w"
+                             sizes="(max-width: 768px) 100vw, 50vw"
+                             alt="거실" 
+                             loading="lazy">
+                    </div>
+                    <div class="space-info">
+                        <h3>거실</h3>
+                        <p>가족이 모이는 따뜻한 중심</p>
+                    </div>
+                </a>
+                
+                <a href="/spaces/bedroom.html" class="space-card" data-space="bedroom">
+                    <div class="space-image">
+                        <img src="assets/images/optimized/bed2-web.jpg" 
+                             srcset="assets/images/optimized/bed2-mobile.jpg 768w, 
+                                     assets/images/optimized/bed2-web.jpg 1920w"
+                             sizes="(max-width: 768px) 100vw, 50vw"
+                             alt="침실" 
+                             loading="lazy">
+                    </div>
+                    <div class="space-info">
+                        <h3>침실</h3>
+                        <p>편안한 휴식의 시작</p>
+                    </div>
+                </a>
+                
+                <a href="/spaces/study.html" class="space-card" data-space="study">
+                    <div class="space-image">
+                        <img src="assets/images/optimized/bookroom-web.jpg" 
+                             srcset="assets/images/optimized/bookroom-mobile.jpg 768w, 
+                                     assets/images/optimized/bookroom-web.jpg 1920w"
+                             sizes="(max-width: 768px) 100vw, 50vw"
+                             alt="서재" 
+                             loading="lazy">
+                    </div>
+                    <div class="space-info">
+                        <h3>서재</h3>
+                        <p>집중과 영감의 공간</p>
+                    </div>
+                </a>
+                
+                <a href="/spaces/dining.html" class="space-card" data-space="dining">
+                    <div class="space-image">
+                        <img src="assets/images/optimized/dinning2-web.jpg" 
+                             srcset="assets/images/optimized/dinning2-mobile.jpg 768w, 
+                                     assets/images/optimized/dinning2-web.jpg 1920w"
+                             sizes="(max-width: 768px) 100vw, 50vw"
+                             alt="다이닝" 
+                             loading="lazy">
+                    </div>
+                    <div class="space-info">
+                        <h3>다이닝</h3>
+                        <p>특별한 시간을 위한 테이블</p>
+                    </div>
+                </a>
+                
+                <a href="/spaces/outdoor.html" class="space-card" data-space="outdoor">
+                    <div class="space-image">
+                        <img src="assets/images/optimized/outdoor2-web.jpg" 
+                             srcset="assets/images/optimized/outdoor2-mobile.jpg 768w, 
+                                     assets/images/optimized/outdoor2-web.jpg 1920w"
+                             sizes="(max-width: 768px) 100vw, 50vw"
+                             alt="아웃도어" 
+                             loading="lazy">
+                    </div>
+                    <div class="space-info">
+                        <h3>아웃도어</h3>
+                        <p>자연과 함께하는 여유</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Signature Collection -->
+    <section id="collections" class="signature-collection">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">시그니처 컬렉션</h2>
+            </div>
+            
+            <div class="collection-grid">
+                <article class="product-card featured">
+                    <div class="product-image">
+                        <img src="assets/images/optimized/sofa product-web.jpg" 
+                             srcset="assets/images/optimized/sofa product-mobile.jpg 768w, 
+                                     assets/images/optimized/sofa product-web.jpg 1920w"
+                             sizes="(max-width: 768px) 100vw, 60vw"
+                             alt="시그니처 소파" 
+                             loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>TIMELESS 소파</h3>
+                        <p>시간이 지날수록 가치를 더하는 디자인</p>
+                        <span class="product-tag">BEST SELLER</span>
+                    </div>
+                </article>
+                
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/optimized/dinningtable-web.jpg" 
+                             srcset="assets/images/optimized/dinningtable-mobile.jpg 768w, 
+                                     assets/images/optimized/dinningtable-web.jpg 1920w"
+                             sizes="(max-width: 768px) 100vw, 30vw"
+                             alt="다이닝 테이블" 
+                             loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>ESSENCE 테이블</h3>
+                        <p>본질에 집중한 미니멀 다이닝</p>
+                    </div>
+                </article>
+                
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/optimized/chair-web.jpg" 
+                             srcset="assets/images/optimized/chair-mobile.jpg 768w, 
+                                     assets/images/optimized/chair-web.jpg 1920w"
+                             sizes="(max-width: 768px) 100vw, 30vw"
+                             alt="라운지 체어" 
+                             loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>COMFORT 체어</h3>
+                        <p>완벽한 휴식을 위한 인체공학적 설계</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Brand Story -->
+    <section class="brand-story">
+        <div class="story-content">
+            <div class="story-text">
+                <h2>삶의 본질을 담는 가구</h2>
+                <p>FUNI는 단순히 공간을 채우는 가구가 아닌,<br>
+                당신의 일상에 가치를 더하는 동반자를 만듭니다.</p>
+                <a href="/about" class="text-link">브랜드 스토리 보기</a>
+            </div>
+            <div class="story-image">
+                <img src="assets/images/optimized/about1-web.jpg" 
+                     srcset="assets/images/optimized/about1-mobile.jpg 768w, 
+                             assets/images/optimized/about1-web.jpg 1920w"
+                     sizes="(max-width: 768px) 100vw, 50vw"
+                     alt="장인정신" 
+                     loading="lazy">
+            </div>
+        </div>
+    </section>
+    
+    <!-- Showroom -->
+    <section class="showroom-cta">
+        <div class="container">
+            <div class="showroom-content">
+                <h2>쇼룸에서 직접 경험하세요</h2>
+                <p>서울 성수동 | 평일 10:00 - 19:00</p>
+                <a href="/showroom" class="btn btn-primary">쇼룸 예약하기</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">FUNI</h3>
+                    <p>당신의 일상이 작품이 되는 공간</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>공간</h4>
+                        <ul>
+                            <li><a href="/spaces/living-room.html">거실</a></li>
+                            <li><a href="/spaces/bedroom.html">침실</a></li>
+                            <li><a href="/spaces/study.html">서재</a></li>
+                            <li><a href="/spaces/dining.html">다이닝</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>브랜드</h4>
+                        <ul>
+                            <li><a href="/about">브랜드 스토리</a></li>
+                            <li><a href="/about/philosophy.html">철학</a></li>
+                            <li><a href="/showroom">쇼룸</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>고객센터</h4>
+                        <ul>
+                            <li>02-1234-5678</li>
+                            <li>평일 10:00 - 18:00</li>
+                            <li>hello@funi.com</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 FUNI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
